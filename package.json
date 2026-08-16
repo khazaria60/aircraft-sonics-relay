@@ -1,0 +1,17 @@
+{
+  "name": "aircraft-sonics-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Polls real flight data near London and broadcasts it to the Aircraft Sonics web page over WebSocket.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
